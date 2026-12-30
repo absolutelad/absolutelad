@@ -1,8 +1,9 @@
 deadpool enthusiast 
 
 
-|| --  i just came back to this game after almost 3 uears so idk how this works...
-hi!!! i sit at the bakery (most of the time 
+ -- hi i just came back to this game after almost 3 uears so idk how this works...
+
+ i sit at the bakery (most of the time 
 
 ⛔/🟢 - on tab or semi affk
 
