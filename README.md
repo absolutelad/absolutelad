@@ -9,7 +9,8 @@ deadpool enthusiast <img width="50" height="50" alt="image" src="https://github.
 ⛔/🟢 - on tab or semi affk
 
  🌙 - off tab or afk
- <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/6abb11e9-12db-4714-8f52-3e16d0e36195" />
+ 
+ <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/6abb11e9-12db-4714-8f52-3e16d0e36195" />
 
 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/fc8baf3b-6218-4528-b016-c3ba74951b51" /> 
